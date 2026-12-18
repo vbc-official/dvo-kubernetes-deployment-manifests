@@ -1,0 +1,17 @@
+{
+  "name": "dvo-kubernetes-deployment-manifests",
+  "displayName": "Kubernetes Deployments, Resource Limits, Probes, and PDBs (Cấu hình Kubernetes Deployment, Resource Limit, Probe và PDB)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-kubernetes-deployment-manifests",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kubernetes Deployments, Resource Limits, Probes, and PDBs | Cấu hình Kubernetes Deployment, Resource Limit, Probe và PDB - Soạn thảo manifest workload Kubernetes bền vững với resource",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-kubernetes-deployment-manifests (Cấu hình Kubernetes Deployment, Resource Limit, Probe và PDB) to my current task",
+    "Validate inputs and checklist for dvo-kubernetes-deployment-manifests"
+  ]
+}
